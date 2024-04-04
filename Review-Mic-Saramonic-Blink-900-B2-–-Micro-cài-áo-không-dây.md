@@ -9,6 +9,7 @@ Thông Số [Saramonic Blink 900 B2](https://htcamera.htskys.com/phu-kien-vlog/m
 Hãng sản xuất: Saramonic
 
 Model: Blink 900 B2
+Xem thêm tại HTCamera: https://htcamera.htskys.com/micro/review-mic-saramonic-blink-900-b2-micro-cai-ao-khong-day/
 
 Blink900 TX
 Viên nang Mic : Viên nang tích hợp 4mm
